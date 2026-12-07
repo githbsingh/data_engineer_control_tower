@@ -1,0 +1,25 @@
+
+{
+  "event_id": "evt-10001",
+  "event_type": "PIPELINE_FAILURE",
+  "event_timestamp": "2026-12-04T20:30:00Z",
+  "source": "AIRFLOW",
+  "environment": "DEV",
+  "project_id": "YOUR_PROJECT_ID",
+  "pipeline": {
+    "dag_id": "customer_daily_pipeline",
+    "task_id": "load_customer_data",
+    "run_id": "scheduled__2026-12-04",
+    "status": "FAILED"
+  },
+  "error": {
+    "error_type": "TABLE_NOT_FOUND",
+    "error_message": "Table customer_staging not found",
+    "severity": "HIGH"
+  },
+  "metadata": {
+    "retry_count": 2,
+    "owner": "data-engineering",
+    "business_domain": "CUSTOMER"
+  }
+}
