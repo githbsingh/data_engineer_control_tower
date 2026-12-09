@@ -1,0 +1,22 @@
+{
+    "event_id": "98c32a9d-b6d0-4c1c-b892-0b32d9de2ba3",
+    "event_type": "PIPELINE_FAILURE",
+    "event_timestamp": "2026-12-09T16:06:39.948132+00:00",
+    "source": "AIRFLOW",
+    "environment": "DEV",
+    "pipeline": {
+        "dag_id": "customer_daily_pipeline",
+        "task_id": "extract_customers",
+        "run_id": "manual__2026-12-09T16:06:22.770393+00:00",
+        "status": "FAILED"
+    },
+    "error": {
+        "error_type": "PIPELINE_FAILURE",
+        "error_message": "Source file not found: /opt/airflow/dags/data/customers.csv",
+        "severity": "HIGH"
+    },
+    "metadata": {
+        "retry_count": 0,
+        "business_domain": "CUSTOMER"
+    }
+}

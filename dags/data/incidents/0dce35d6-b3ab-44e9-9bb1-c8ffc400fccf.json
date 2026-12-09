@@ -1,0 +1,22 @@
+{
+    "event_id": "0dce35d6-b3ab-44e9-9bb1-c8ffc400fccf",
+    "event_type": "PIPELINE_FAILURE",
+    "event_timestamp": "2026-12-09T16:18:16.862054+00:00",
+    "source": "AIRFLOW",
+    "environment": "DEV",
+    "pipeline": {
+        "dag_id": "customer_daily_pipeline",
+        "task_id": "transform_customers",
+        "run_id": "manual__2026-12-09T16:18:12.802795+00:00",
+        "status": "FAILED"
+    },
+    "error": {
+        "error_type": "PIPELINE_FAILURE",
+        "error_message": "'first_name'",
+        "severity": "HIGH"
+    },
+    "metadata": {
+        "retry_count": 0,
+        "business_domain": "CUSTOMER"
+    }
+}
